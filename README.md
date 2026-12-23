@@ -344,19 +344,6 @@ This project demonstrates the process of calculating Z-Scores, applying a thresh
 
 However, outlier detection should not be confused with automatic data cleaning. The decision to remove or modify an observation should always consider the distribution, domain knowledge, and impact on the machine learning task.
 
-## 🔗 Repository
-
-Explore the notebook and dataset:
-
-**[Z-Score Treatment – GitHub Repository](https://github.com/mani787060/Z-Score-treatment)**
-
-## 👨‍💻 Author
-
-**Mani Ratan**
-
-- GitHub: [@mani787060](https://github.com/mani787060)
-- LinkedIn: [Mani Ratan](https://www.linkedin.com/in/mani-ratan-159963289/)
-
 ---
 
 If you find this project useful for learning statistical outlier detection and machine learning preprocessing, consider giving the repository a ⭐ star.
