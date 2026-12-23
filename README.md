@@ -6,7 +6,7 @@
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E)
 ![Status](https://img.shields.io/badge/Project-Completed-success)
 
-## 📌 Project Overview
+## Project Overview
 
 Outliers are observations that differ significantly from the general pattern of a dataset. They may occur because of measurement errors, unusual events, incorrect data entry, or naturally extreme values.
 
@@ -18,7 +18,7 @@ Using the `placement.csv` dataset, this project explores how to calculate Z-Scor
 
 The objective is to understand how statistical outlier detection can support data preprocessing in machine learning workflows.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Understand the concept of outliers and their impact on data analysis.
 - Learn how the Z-Score method identifies extreme observations.
@@ -29,7 +29,7 @@ The objective is to understand how statistical outlier detection can support dat
 - Visualize changes in numerical distributions.
 - Understand the assumptions, advantages, and limitations of Z-Score treatment.
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```text
 Z-Score-treatment/
@@ -39,7 +39,7 @@ Z-Score-treatment/
 └── README.md
 ```
 
-## 📊 Dataset Description
+## Dataset Description
 
 **Dataset:** `placement.csv`
 
@@ -57,7 +57,7 @@ Before applying the technique, it is important to:
 
 **Note:** Z-Score calculations are intended for numerical features. Categorical columns should not be included directly in the calculation.
 
-## 🧠 What Is an Outlier?
+## What Is an Outlier?
 
 An outlier is a data point that lies unusually far from the majority of observations.
 
@@ -73,7 +73,7 @@ The value 100 may be a potential outlier, but it should be investigated before r
 
 Outlier detection helps identify such unusual values for further analysis.
 
-## 📖 Understanding the Z-Score Method
+## Understanding the Z-Score Method
 
 The Z-Score, also known as the standard score, measures the distance between an observation and the mean in units of standard deviation.
 
@@ -114,7 +114,7 @@ An observation is flagged when its absolute Z-Score exceeds 3.
 
 This is a practical rule of thumb, not a universal definition of an outlier. Its usefulness depends on the distribution and context of the data.
 
-## ⚙️ How Z-Score Outlier Detection Works
+## How Z-Score Outlier Detection Works
 
 The general workflow involves the following stages:
 
@@ -159,7 +159,7 @@ The general workflow involves the following stages:
          Treated Dataset
 ```
 
-## 💻 Implementation Guide
+## Implementation Guide
 
 The following examples illustrate the standard Python workflow for Z-Score detection and treatment. They are reference examples and may need adjustment to match the exact column names and operations in the notebook.
 
@@ -267,7 +267,7 @@ plt.show()
 
 Boxplots can help visually compare the spread of numerical features and identify changes after treatment.
 
-## 📊 Z-Score and Outlier Treatment
+## Z-Score and Outlier Treatment
 
 | Component | Purpose |
 |---|---|
@@ -278,7 +278,7 @@ Boxplots can help visually compare the spread of numerical features and identify
 | Outlier Mask | Identifies observations exceeding the threshold. |
 | Filtering | Removes selected observations based on a treatment rule. |
 
-## 🔍 Key Observations
+## Key Observations
 
 - Z-Score measures how far an observation is from its feature mean.
 - A threshold of ±3 is commonly used to identify potential outliers.
@@ -289,7 +289,7 @@ Boxplots can help visually compare the spread of numerical features and identify
 - Removing observations can change the shape, spread, and size of the dataset.
 - Outliers should be investigated before deciding whether they need treatment.
 
-## ✅ Advantages
+## Advantages
 
 - Simple mathematical concept and implementation.
 - Easy to calculate using NumPy and Pandas.
@@ -298,7 +298,7 @@ Boxplots can help visually compare the spread of numerical features and identify
 - Can be integrated into data preprocessing workflows.
 - Helps support exploratory data analysis and data quality checks.
 
-## ⚠️ Limitations
+## Limitations
 
 - **Distribution Sensitivity:** The method works best when numerical data is approximately normally distributed.
 - **Influence of Extreme Values:** Outliers can affect the mean and standard deviation, potentially influencing their own Z-Scores.
@@ -308,7 +308,7 @@ Boxplots can help visually compare the spread of numerical features and identify
 - **Feature-Wise Analysis:** Individual Z-Scores do not necessarily identify multivariate outliers that are unusual only when features are considered together.
 - **Small Samples:** Mean and standard deviation estimates can be unstable when very few observations are available.
 
-## 🛠️ Alternative Outlier Treatment Techniques
+## Alternative Outlier Treatment Techniques
 
 Z-Score is one of several approaches to handling extreme observations.
 
@@ -322,7 +322,7 @@ Z-Score is one of several approaches to handling extreme observations.
 
 The appropriate method depends on the distribution, dataset size, feature characteristics, and objective of the analysis.
 
-## 💡 Best Practices
+## Best Practices
 
 1. Explore feature distributions before applying Z-Score treatment.
 2. Check for missing values and data-entry errors.
@@ -334,7 +334,7 @@ The appropriate method depends on the distribution, dataset size, feature charac
 8. In predictive machine learning workflows, learn preprocessing rules using training data only and apply the fitted rules to validation and test data.
 9. Evaluate whether outlier treatment actually improves downstream model performance.
 
-## 🏁 Conclusion
+## Conclusion
 
 Z-Score is a useful statistical method for identifying potential outliers in numerical datasets.
 
